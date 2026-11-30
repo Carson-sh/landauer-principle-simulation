@@ -1,0 +1,7 @@
+metric,value,unit
+mean_heat,0.7308535509977026,kBT
+standard_deviation,0.02958645929054632,kBT
+standard_error,0.007639190940368639,kBT
+erasure_success_rate,96.74,percent
+landauer_limit,0.6931471805599453,kBT
+relative_difference,5.44,percent
